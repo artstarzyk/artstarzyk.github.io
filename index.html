@@ -22,21 +22,20 @@
 
     <style>
       body {
-        background-color: rgb(182, 219, 241);
+        background-color: hsl(212, 45%, 89%);
         display: flex;
         height: 100vh;
         justify-content: center;
         align-items: center;
+        margin: 0;
       }
-      .main {
+      main {
         font-size: 15px;
         font-family: "Outfit", sans-serif;
         text-align: center;
         background-color: white;
         padding: 15px;
         border-radius: 15px;
-        margin: 25px;
-        
       }
       .image {
         width: 300px;
@@ -47,18 +46,24 @@
         margin: 0 auto;
         width: 260px
       }
+      h1 {
+        font-size: 1.5em;
+      }
+      p {
+        color: grey;
+      }
     </style>
   </head>
   <body>
-    <div class="main">
+    <main>
       <img src="./images/image-qr-code.png" alt="image-qr-code" class="image" />
       <div class="info">
-        <h2>Improve your front-end skills by building projects</h2>
+        <h1>Improve your front-end skills by building projects</h1>
         <p>
           Scan the QR code to visit Frontend Mentor and take your coding skills
           to the next level
         </p>
       </div>
-    </div>
+    </main>
   </body>
 </html>
